@@ -1,0 +1,5 @@
+name: CI
+on: [pull_request]
+jobs:
+  quality:
+    uses: REPLACE_ORG/.github/.github/workflows/reusable-ci.yml@v1
